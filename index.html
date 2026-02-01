@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Birthday Journey 🌷</title>
+
+<style>
+/* ===== GLOBAL ===== */
+*{
+  box-sizing:border-box;
+  font-family:"Comic Sans MS","Poppins",cursive;
+}
+
+body{
+  margin:0;
+  height:100vh;
+  overflow:hidden;
+}
+
+/* ===== HEART BACKGROUND ===== */
+.hearts::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  background:
+    radial-gradient(circle at 20% 20%,rgba(255,105,180,.18) 10px,transparent 11px),
+    radial-gradient(circle at 70% 30%,rgba(255,105,180,.18) 12px,transparent 13px),
+    radial-gradient(circle at 40% 70%,rgba(255,105,180,.18) 14px,transparent 15px);
+  background-size:120px 120px;
+}
+
+/* ===== PAGE BASE ===== */
+.page{
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  transition:.9s ease;
+}
+.page>*{position:relative;z-index:1;}
+
+/* ===== VISIBILITY ===== */
+#p2,#p3,#p4,#p5,#p6,#p7{opacity:0;pointer-events:none;}
+
+.show2 #p1{opacity:0;}
+.show2 #p2{opacity:1;pointer-events:auto;}
+
+.show3 #p2{opacity:0;}
+.show3 #p3{opacity:1;pointer-events:auto;}
+
+.show4 #p3{opacity:0;}
+.show4 #p4{opacity:1;pointer-events:auto;}
+
+.show5 #p4{opacity:0;}
+.show5 #p5{opacity:1;pointer-events:auto;}
+
+.show6 #p5{opacity:0;}
+.show6 #p6{opacity:1;pointer-events:auto;}
+
+.show7 #p6{opacity:0;}
+.show7 #p7{opacity:1;pointer-events:auto;}
+
+/* ===== IMAGES ===== */
+img{
+  width:280px;
+  border-radius:18px;
+  box-shadow:0 12px 30px rgba(0,0,0,.35);
+}
+
+/* ===== BUTTONS ===== */
+button{
+  margin-top:20px;
+  padding:14px 26px;
+  border-radius:30px;
+  border:none;
+  background:#ff7eb9;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+
+/* ===== BUTTERFLY ===== */
+.butterfly{
+  font-size:50px;
+  background:none;
+  border:none;
+  cursor:pointer;
+  animation:glow 1.6s infinite alternate, flap .6s infinite alternate;
+}
+@keyframes glow{
+  from{filter:drop-shadow(0 0 6px #ff7eb9);}
+  to{filter:drop-shadow(0 0 16px #ff1493);}
+}
+@keyframes flap{
+  from{transform:rotate(-6deg);}
+  to{transform:rotate(6deg);}
+}
+
+/* ===== CARDS ===== */
+.card{
+  width:85%;
+  max-width:360px;
+  padding:22px;
+  border-radius:20px;
+  text-align:center;
+  color:white;
+  transition:.8s;
+}
+.brown{background:#8b5a3c;}
+.blue{background:#3b5cff;}
+.red{background:#b30000;}
+
+.arrow{
+  font-size:13px;
+  opacity:.75;
+  margin-top:8px;
+}
+
+/* ===== FLOWER BUTTON ===== */
+.flower-btn{
+  margin-top:18px;
+  font-size:26px;
+  background:none;
+  border:none;
+  cursor:pointer;
+  animation:glow 1.6s infinite alternate;
+}
+
+/* ===== FINAL PAGE ===== */
+.final{
+  background:#b30000;
+  color:#fff3e0;
+  text-align:center;
+}
+
+/* ===== FINAL PAGE TEXT SIZE FIX (THIS WAS MISSING) ===== */
+.final h2{
+  font-size:16px;
+  line-height:1.35;
+  font-weight:normal;
+  margin:0;
+  padding:0 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page" id="p1" style="background:black;color:white;">
+  <img src="https://img.sanishtech.com/u/d6cf285337c5f65d1f2b64dce9c0df3f.jpg" alt="1000063743" width="512" height="512" loading="lazy" style="max-width:100%;height:auto;">
+  <div onclick="go2()" style="margin-top:14px;cursor:pointer;opacity:.75;text-align:center;">
+    YAH LO RING AUR FHOOL AAP KA LIYA 🌷✨
+    <div class="arrow">⬆ click here</div>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page hearts" id="p2" style="background:linear-gradient(135deg,#ffd6e8,#fff1f7);">
+  <img src="https://img.sanishtech.com/u/36b1f4ffac86471f7799172bbc7d5208.png">
+  <button onclick="go3()">AEEEEE 😝 SHANTI SEA CLICK KARO FATA FAT SEA!!! 😋🤙🏻</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page hearts" id="p3" style="background:linear-gradient(135deg,#ffd6e8,#fff1f7);">
+  <img src="https://img.sanishtech.com/u/fa818e26f92af8ed7d36b469c86c1960.png">
+  <div style="margin:18px;text-align:center;">
+    HEMLOOOOOOOOOOOOOOOOOOO<br>
+    JIIIIIIIIIIIIIIIIII<br><br>
+    💖 HAPPY BIRTHDAY BABY 💖
+  </div>
+  <button class="butterfly" onclick="go4()">🦋</button>
+  <div class="arrow">⬆ click here</div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page hearts" id="p4" style="background:linear-gradient(135deg,#ffd6e8,#fff1f7);">
+  <div class="card brown" onclick="go5()">
+    <img src="https://img.sanishtech.com/u/a462c052f757b7ecf592fd6f92d8753c.png">
+    <p>
+      HAPPY BIRTHDAY MY CUTE LITTLE BABY!!! 🌷✨<br><br>
+      YAYYYYYYYYYYYY!!! it's your special day and I really hope you know
+      how much you mean to me. i'm so glad to have you in my life and
+      i promise i'll try my best to make every single day special for you.
+      <br><br>
+      my wifu i love you endlessly forever !!! 🌷✨
+    </p>
+    <div class="arrow">⬆ click on it</div>
+  </div>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page hearts" id="p5" style="background:linear-gradient(135deg,#ffd6e8,#fff1f7);">
+  <div class="card blue" onclick="go6()">
+    <p style="font-size:13px;line-height:1.6;">
+      MY LOVE≈!!!🌷✨<br><br>
+      I LOVE YOU SO MUCH AND I REALLY REALLY HOPE YOU KNOW THAT NOT JUST BY WORDS BUT BY THE WAY MY HEART FEELS FOR YOU EVERY SINGLE MOMENT YOU ARE ALWAYS ON MY MIND IN MY THOUGHTS IN MY PRAYERS AND DEEP INSIDE MY SOUL YOU ARE MY EVERYTHING MY HAPPINESS MY PEACE MY COMFORT AND MY SAFE PLACE I LOVE YOU ALWAYS WITHOUT ANY CONDITIONS WITHOUT ANY LIMITS AND WITHOUT ANY DOUBT NO MATTER WHAT HAPPENS NO MATTER WHERE LIFE TAKES US MY LOVE FOR YOU WILL NEVER FADE IT WILL ONLY GROW STRONGER DEEPER AND MORE PURE WITH TIME YOU MAKE ME FEEL COMPLETE YOU MAKE ME FEEL UNDERSTOOD YOU MAKE ME FEEL LIKE I BELONG SOMEWHERE AND THAT SOMEWHERE IS WITH YOU WHEN I THINK ABOUT YOU MY HEART FEELS WARM MY SMILE COMES OUT NATURALLY AND MY WORLD FEELS RIGHT YOU ARE NOT JUST SOMEONE I LOVE YOU ARE THE PERSON I CHOOSE EVERY DAY IN EVERY MOOD IN EVERY SITUATION IN EVERY HIGH AND EVERY LOW I WANT TO STAY WITH YOU HOLD YOU SUPPORT YOU CARE FOR YOU AND LOVE YOU IN WAYS THAT MAKE YOU FEEL SAFE AND CHERISHED YOU ARE MY BABY MY PRIORITY MY BIGGEST BLESSING AND THE MOST PRECIOUS PART OF MY LIFE I LOVE YOU MORE THAN WORDS CAN EVER EXPRESS AND I WILL KEEP LOVING YOU TODAY TOMORROW AND FOREVER AND EVER MY LOVE!!!!!!!! 🌷✨
+      <br><br>
+      I AM YOURS AND YOU ARE MINE ALWAYS≈!!!🌷✨
+    </p>
+    <div class="arrow">⬆ click on it</div>
+  </div>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page hearts" id="p6" style="background:linear-gradient(135deg,#ffd6e8,#fff1f7);">
+  <div class="card red">
+    <p style="font-size:13px;line-height:1.6;">
+      I WISH THIS DAY MEANS A LOT TO YOU AND IF FOR ANY REASON IT DOESN’T THEN I PROMISE I’LL MAKE SURE TO TURN IT INTO SOMETHING SPECIAL FOR YOU YOU DESERVE TO FEEL LOVED CELEBRATED AND HAPPY TODAY AND ALWAYS SO PLEASE ENJOY YOUR SPECIAL DAY WITH A BIG SMILE ON YOUR FACE KNOWING THAT I’M RIGHT HERE THINKING OF YOU AND LOVING YOU MORE THAN EVER≈!!!🌷✨
+    </p>
+    <button class="flower-btn" onclick="go7()">🌷🌷🌷🌷</button>
+    <div class="arrow">⬆ click on it</div>
+  </div>
+</div>
+
+<!-- PAGE 7 -->
+<div class="page final" id="p7">
+  <img src="https://img.sanishtech.com/u/c2464a9a71e1d9ba5ba97fd30bfb4401.jpg" alt="1000063744" width="680" height="569" loading="lazy" style="max-width:100%;height:auto;">
+  <h2>
+    ONCE AGAIN MY LOVE!!!!!!!🌷✨<br><br>
+    HAPPYYYYYYYYYYYYYYYYYYY
+    BIRTHDAYYYYYYYYYYYYYYYYYYYYYYYYYYYY 
+    MYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
+    CUTEEEEEEEEEEEEEEEEEEEEEEEE
+    LITTLEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE
+    BABYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
+    😭🌷🛐✨
+  </h2>
+</div>
+
+<script>
+function go2(){document.body.classList.add("show2");}
+function go3(){document.body.classList.add("show3");}
+function go4(){document.body.classList.add("show4");}
+function go5(){document.body.classList.add("show5");}
+function go6(){document.body.classList.add("show6");}
+function go7(){document.body.classList.add("show7");}
+</script>
+
+</body>
+</html>
